@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 Shruti 🎆💖</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #000428, #004e92);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-top: 40px;
+            text-shadow: 3px 3px 15px gold;
+        }
+
+        h2 {
+            color: #ffe066;
+            text-shadow: 0 0 10px #ffd700;
+        }
+
+        .timer {
+            font-size: 2rem;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .box {
+            width: 85%;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            font-size: 1.3rem;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(6px);
+        }
+
+        button {
+            background: gold;
+            color: black;
+            border: none;
+            padding: 10px 25px;
+            font-size: 17px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #ffdd33;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎆 Happy New Year Shruti 🎆</h1>
+    <h2>💖 Cheers to a Beautiful New Beginning 💖</h2>
+
+    <!-- COUNTDOWN TIMER -->
+    <div class="timer">
+        Countdown to 2026: <span id="countdown"></span>
+    </div>
+
+    <!-- WISHES -->
+    <div class="box">
+        <p>🎉 Shruti, may this new year fill your life with joy, growth, success and endless happiness!</p>
+        <p>💖 I wish 2026 gives you reasons to smile and memories to cherish.</p>
+        <p>🌟 New beginnings, new hopes, new dreams — all waiting for you.</p>
+        <p>❤️ Thank you for being someone who makes life feel special.</p>
+        <p>✨ Once again... <b>Happy New Year 2026!</b> ✨</p>
+    </div>
+
+    <!-- SHRUTI DETAILS -->
+    <div class="box">
+        <h2>💛 Little Things About me do you know Shruti 💛</h2>
+        <p>📅 Birthdate – 8th March</p>
+        <p>🎨 Favourite Colour – Yellow</p>
+        <p>🍽️ Favourite Food – Kadhi</p>
+        <p>🎭 Favourite Actor – Sushant Singh Rajput</p>
+        <p>💬 Most Beautiful Time – Talking with you ❤️</p>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="box">
+        <h2>❓ Shruti EQuiz 2026 ❓</h2>
+        <p>Q: Birthdate? <button onclick="alert('8th March 🎂')">Show</button></p>
+        <p>Q: Favourite Colour? <button onclick="alert('Yellow 💛')">Show</button></p>
+        <p>Q: Favourite Food? <button onclick="alert('Kadhi 🍽️')">Show</button></p>
+        <p>Q: Favourite Actor? <button onclick="alert('Sushant Singh Rajput ⭐')">Show</button></p>
+        <p>Q: Best moment of the day? <button onclick="alert('Talking with you ❤️')">Show</button></p>
+    </div>
+    <!-- QUIZ -->
+    <div class="box">
+        <h2>❓ Shruti Quiz 2026 ❓</h2>
+        <p>Q: Birthdate? <button onclick="alert('13th August 🎂')">Show</button></p>
+        <p>Q: Favourite Colour? <button onclick="alert('Pink 💛')">Show</button></p>
+        <p>Q: Favourite Food? <button onclick="alert('Chocklates 🍽️')">Show</button></p>
+        <p>Q: Favourite Actor? <button onclick="alert('SRK ⭐')">Show</button></p>
+        <p>Q: Best moment of the day? <button onclick="alert('❤️')">Show</button></p>
+    </div>
+
+    <!-- ROMANTIC MESSAGES -->
+    <div class="box">
+        <h2>💞 Beautiful Words for You, Shruti 💞</h2>
+        <p>❤️ In a world full of people, you feel like home to me.</p>
+        <p>🌙 If I could live a moment forever, it would be the moment I’m talking with you.</p>
+        <p>✨ You are not just a part of my story… you are the most beautiful chapter.</p>
+        <p>🌹 Some people make life better by just being in it — you are that person for me.</p>
+        <p>💛 I don’t know what the future holds, but I want you in mine.</p>
+        <p>💖 My heart smiles a little extra whenever I hear your name.</p>
+        <p>🕊️ You are not just special to me… you are my peace, my warmth, my favourite feeling.</p>
+    </div>
+
+    <!-- SPECIAL BUTTON -->
+    <button onclick="alert('✨ Wishing you an unforgettable 2026 Shruti! 🎆💖')">
+        Click for a New Year Wish 🚀
+    </button>
+
+    <!-- TIMER SCRIPT -->
+    <script>
+        var target = new Date("Jan 1, 2026 00:00:00").getTime();
+        var x = setInterval(function () {
+            var now = new Date().getTime();
+            var distance = target - now;
+
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown").innerHTML =
+                days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "🎉 HAPPY NEW YEAR 2026 🎉";
+                document.body.style.background = "linear-gradient(135deg, #ff4e50, #f9d423)";
+            }
+        }, 1000);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class IDModel{
+            constructor(username,userage,userrollno){
+                this.name=username;
+                this.age=userage;
+                this.rollno=userrollno;
+            }
+            printId(){
+                document.writeln("Name: "+this.name+ "Age: " + this.age+ ("Roll No: " + this.rollno + "<br>"));
+                document.writeln(` Name is ${this.name},age ${this.age}, and the roll no is ${this.rollno} <br>`);
+                document.writeln("Age: "+this.age+"<br>");
+                document.writeln("Roll No: "+this.rollno+"<br>");
+            }
+        }
+        let student1=new IDModel("David",21,101);
+        let student2=new IDModel("Sarah",22,102);
+        student1.printId();
+        student2.printId();
+        
+    </script>
+</body>
+</html>

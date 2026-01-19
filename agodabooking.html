@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agoda Style Hotel Booking</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f1f1f1;}
+        header {background:#003580; color:#fff; padding:15px; text-align:center;}
+        
+        .search-box {
+            background:white; padding:20px; margin:20px auto;
+            width:80%; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);
+            display:flex; gap:10px;
+        }
+        input, button {
+            padding:10px; border:1px solid #ccc; border-radius:5px; width:100%;
+        }
+        button {background:#003580; color:white; cursor:pointer;}
+        
+        .hotel-container {display:flex; flex-wrap:wrap; gap:20px; justify-content:center; padding:20px;}
+        .hotel-card {
+            background:white; width:250px; border-radius:10px; overflow:hidden;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        .hotel-card img {width:100%; height:150px; object-fit:cover;}
+        .hotel-card .info {padding:10px;}
+        .hotel-card button {width:100%; background:#ff385c; margin-top:10px;}
+        
+        footer {background:#002349; color:white; text-align:center; padding:10px; margin-top:20px;}
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Agoda Booking Clone</h1>
+    <p>Find the best hotels & travel deals!</p>
+</header>
+
+<!-- Search Bar -->
+<div class="search-box">
+    <input type="text" placeholder="Where are you going?">
+    <input type="date">
+    <input type="number" placeholder="Guests" min="1">
+    <button>Search</button>
+</div>
+
+<!-- Hotel Cards -->
+<div class="hotel-container">
+    <div class="hotel-card">
+        <img src="https://travelworldonline.in/wp-content/uploads/2024/07/AgodaGoa-and-Bali-1024x576.jpg"alt="Hotel 1">
+        <div class="info">
+            <h3>Luxury Palace Hotel</h3>
+            <p>⭐ 4.5 | $120/Night</p>
+            <button>Book Now</button>
+        </div>
+    </div>
+
+    <div class="hotel-card">
+        <img src="https://via.placeholder.com/250x150" alt="Hotel 2">
+        <div class="info">
+            <h3>City View Resort</h3>
+            <p>⭐ 4.2 | $95/Night</p>
+            <button>Book Now</button>
+        </div>
+    </div>
+
+    <div class="hotel-card">
+        <img src="https://via.placeholder.com/250x150" alt="Hotel 3">
+        <div class="info">
+            <h3>Ocean Breeze Inn</h3>
+            <p>⭐ 4.8 | $140/Night</p>
+            <button>Book Now</button>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 Agoda Clone | Designed by Beginner HTML Learner</p>
+</footer>
+
+</body>
+</html>

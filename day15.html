@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Random user</h1>
+        <div id="user">
+
+        </div>
+        <button onclick="fetchData()">Get user</button>
+
+    </div>
+    <script>
+        let userContainer=document.getElementById("user");
+         async function fetchData(){
+            try {
+                let response=await fetch("https://randomuser.me/api/");
+                let data=await response.json();
+                console.log(data);
+                let user=data.results[0];
+                let name=`${user.name.title} ${user.name.first} ${user.name.last}`;
+                let image=user.picture.medium;
+                userContainer.innerHTML=`<img src="${image}" alt="User Picture"><h1> Name: ${name}</h1> Email: ${user.email}<br> Location: ${user.location.city}, ${user.location.country}<br>`;
+                let userInfo=`
+                <img src="${image}" alt="User Picture"><br>
+                Name: ${name}<br>
+                Email: ${user.email}<br>
+                Location: ${user.location.city}, ${user.location.country}<br>
+                `;
+                userContainer.innerHTML=userInfo;
+            } catch (error) {
+                alert("Failed to fetch user data.");
+                console.log("Error fetching data: "+error);
+            }
+            
+               
+            
+        }
+    </script>
+</body>
+</html>
